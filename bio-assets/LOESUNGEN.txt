@@ -1,0 +1,9 @@
+01 blutkreislauf: 1 = Sauerstoffarmes Blut; 2 = Lungenarterie; 3 = Rechte Herzhälfte; 4 = Hohlvene; 5 = Lungenkapillaren; 6 = Lungenvene; 7 = Linke Herzhälfte; 8 = Aorta; 9 = Körperkapillaren
+02 herz: 1 = Obere Hohlvene; 2 = Rechter Vorhof; 3 = Rechte Herzkammer; 4 = Aorta; 5 = Lungenarterie; 6 = Linker Vorhof; 7 = Mitralklappe; 8 = Linke Herzkammer; 9 = Herzscheidewand
+03 blutzellen: 1 = Erythrozyten; 2 = Leukozyten; 3 = Thrombozyten; 4 = Blutplasma
+04 blutgruppen: 1 = A; 2 = B; 3 = AB; 4 = 0
+05 wundverschluss: 1 = Verletzung der Gefäßwand; 2 = Blutplättchen verklumpen; 3 = Fibrinnetz bildet sich; 4 = Wundschorf entsteht
+06 lymphsystem: 1 = Halslymphknoten; 2 = Thymus; 3 = Lymphgefäße; 4 = Achsellymphknoten; 5 = Milz; 6 = Leistenlymphknoten; 7 = Rotes Knochenmark
+07 immunabwehr: 1 = Haut; 2 = Atemwege; 3 = Magensäure; 4 = Darm; 5 = Erkennen und Anheften; 6 = Umschließen; 7 = Einschließen und Zersetzen; 8 = Ausscheiden der Reste
+08 entzuendung: 1 = Rötung; 2 = Erwärmung; 3 = Schwellung; 4 = Schmerz; 5 = Eingeschränkte Funktion
+Hinweis: Originalpfeile in Herz und Kreislauf nicht fachlich korrigiert; vor Einsatz prüfen. Einige Restbeschriftungen bleiben sichtbar. Detailbilder sind Ausschnitte.
